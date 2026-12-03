@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="132" viewBox="0 0 132 132" role="img" aria-labelledby="title desc">
+  <title id="title">Threadline — Social publishing API</title>
+  <desc id="desc">Ivory and turquoise threads weave between small post records, echoing Threadline&#x27;s connected accounts and publishing cover.</desc>
+  <defs><clipPath id="frame"><rect x="1" y="1" width="130" height="130" rx="8"/></clipPath></defs>
+  <rect x="1" y="1" width="130" height="130" rx="8" fill="#101e29" stroke="#33636b"/>
+  <g clip-path="url(#frame)">
+<g fill="none" stroke-linecap="round">
+<path d="M-12 99C22 16 63 112 105 50s52 12 36 42" stroke="#134d56" stroke-width="17"/>
+<path d="M-12 99C22 16 63 112 105 50s52 12 36 42" stroke="#39d6c0" stroke-width="5"/>
+<path d="M-12 99C22 16 63 112 105 50s52 12 36 42" stroke="#b3f2e8" stroke-width=".8"/>
+<path d="M-8 55c39 69 64-33 99 7s53-2 59-18" stroke="#34575b" stroke-width="12"/>
+<path d="M-8 55c39 69 64-33 99 7s53-2 59-18" stroke="#f4f0e7" stroke-width="3"/>
+</g>
+<g fill="#142d38" stroke="#709d9e" stroke-width=".7">
+<rect x="16" y="43" width="36" height="21" rx="3"/><rect x="73" y="83" width="39" height="20" rx="3"/>
+</g>
+<g fill="#39d6c0"><circle cx="23" cy="50" r="2"/><circle cx="80" cy="90" r="2"/></g>
+<g stroke="#cbe2de"><path d="M29 49h16m-24 8h24M86 89h19m-26 7h26"/></g><text x="66" y="25" fill="#f4f0e7" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="700">Threadline</text><text x="66" y="121" fill="#a6d8d2" font-family="monospace" font-size="8" text-anchor="middle">Social publishing API</text>
+  </g>
+</svg>
