@@ -24,6 +24,8 @@ My design work spans brand strategy, visual and verbal identity, and the interfa
 
 ## Selected projects
 
+![Stippled silver-gray architectural model on a near-black background](assets/profile/selected-projects-cover.webp)
+
 <h3><a href="https://yaqyn.dev/work/projects/hyperquote/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hyperquote-logo.png"><img src="assets/profile/hyperquote-logo-light.png" width="400" alt="HyperQuote"></picture></a></h3>
 
 I designed and built HyperQuote for building-materials procurement in Egypt. A request starts with a specification and a quantity; by the time the materials reach a site, someone has priced them, checked stock, approved payment, and arranged delivery. HyperQuote connects those handoffs through a customer portal, staff workspaces, and a driver app. The public walkthrough uses fictional data; the application source is private.
@@ -100,6 +102,14 @@ Returning to a task should not mean rebuilding its workspace. The daily setup ke
 </details>
 
 ---
+
+<section>
+
+## Learning Journey
+
+![Stippled silver-gray trail winding up a mountain ridge on a near-black background](assets/profile/learning-journey-cover.webp)
+
+The work starts with what someone needs to do and where the process can go wrong. Those details shape the rules the software enforces and what the interface makes visible. They also give us something concrete to test before a release.
 
 <details>
 <summary><strong>How I approach the work &amp; Stack</strong></summary>
@@ -182,60 +192,56 @@ Docker for consistent environments, Kubernetes where the workload calls for orch
 
 </details>
 
+I studied several subjects in parallel. Accounting gave me questions to take into data analysis, and learning how to run a service changed how I built backend projects. The certificates and selected coursework below are grouped by subject rather than date.
+
 <details>
-<summary><strong>Learning Journey</strong></summary>
-
-### Certificates, coursework, and continuing study
-
-I studied these subjects in parallel rather than finishing one before starting the next. I could bring a question from accounting into data analysis, or take something I learned about running a service back into a backend project. The sections below group the study by subject, not by when it happened.
+<summary><strong>Certificates</strong></summary>
 
 #### Completed Boot.dev learning paths
 
 Boot.dev gave my study a structure. Backend TypeScript and Backend Go let me work through similar problems in two languages. DevOps took the work beyond getting a program to run; Data Analyst brought my accounting background back into the picture. I completed all four paths on 2 November 2026.
 
-- **DevOps** · [View certificate](https://www.boot.dev/certificates/20fb86ff-688f-40ac-90db-5523f2e7dd16)
-- **Backend TypeScript** · [View certificate](https://www.boot.dev/certificates/d031a0aa-3fb6-46f6-a544-f76816e3f130)
-- **Backend Go** · [View certificate](https://www.boot.dev/certificates/ec115074-c6ee-4b37-87ac-d4e2d4478460)
-- **Data Analyst** · [View certificate](https://www.boot.dev/certificates/d1c094c7-64ed-4a07-9f5e-874903be2fd2)
+- **DevOps** · [Certificate](https://www.boot.dev/certificates/20fb86ff-688f-40ac-90db-5523f2e7dd16)
+- **Backend TypeScript** · [Certificate](https://www.boot.dev/certificates/d031a0aa-3fb6-46f6-a544-f76816e3f130)
+- **Backend Go** · [Certificate](https://www.boot.dev/certificates/ec115074-c6ee-4b37-87ac-d4e2d4478460)
+- **Data Analyst** · [Certificate](https://www.boot.dev/certificates/d1c094c7-64ed-4a07-9f5e-874903be2fd2)
 
 #### Selected coursework
 
-I used coursework from several providers to go deeper where the projects raised questions: how to model data, deploy a service, or decide whether a model’s answer is useful. The [CV](https://yaqyn.dev/cv/#cv-coursework) brings these records together. The selection includes programs studied in part; a program title isn’t a claim of exam-based certification.
+I used coursework from several providers to go deeper where the projects raised questions: how to model data, deploy a service, or decide whether a model’s answer is useful. The [CV](https://yaqyn.dev/cv/#cv-coursework) brings these records together.
 
 **Software engineering and cloud**
 
-- **AWS Developer Professional Certificate** · Amazon Web Services · [Accomplishment record](https://www.coursera.org/account/accomplishments/specialization/ZULD9ESYZX7M)
-- **Cloud-Native Development with OpenShift and Kubernetes Specialization** · Red Hat · [Accomplishment record](https://www.coursera.org/account/accomplishments/specialization/8DMD4Z3JGLRN)
-- **IBM DevOps and Software Engineering Professional Certificate** · IBM · [Accomplishment record](https://www.coursera.org/account/accomplishments/specialization/FFWMWNI7DYDR)
-- **Meta Back-End Developer Professional Certificate** · Meta · [Accomplishment record](https://www.coursera.org/account/accomplishments/specialization/V6UPE8WWW5C2)
-- **Meta Database Engineer Professional Certificate** · Meta · [Accomplishment record](https://www.coursera.org/account/accomplishments/specialization/RQ7PT7XK2OW9)
+- **AWS Developer Professional Certificate** · Amazon Web Services · [View record](https://www.coursera.org/account/accomplishments/specialization/ZULD9ESYZX7M)
+- **Cloud-Native Development with OpenShift and Kubernetes Specialization** · Red Hat · [View record](https://www.coursera.org/account/accomplishments/specialization/8DMD4Z3JGLRN)
+- **IBM DevOps and Software Engineering Professional Certificate** · IBM · [View record](https://www.coursera.org/account/accomplishments/specialization/FFWMWNI7DYDR)
+- **Meta Back-End Developer Professional Certificate** · Meta · [View record](https://www.coursera.org/account/accomplishments/specialization/V6UPE8WWW5C2)
+- **Meta Database Engineer Professional Certificate** · Meta · [View record](https://www.coursera.org/account/accomplishments/specialization/RQ7PT7XK2OW9)
 
 **Data analytics and business intelligence**
 
-- **Google Data Analytics Professional Certificate** · Google · [Accomplishment record](https://www.coursera.org/account/accomplishments/specialization/1PZAULSE7FGL)
-- **Meta Data Analyst Professional Certificate** · Meta · [Accomplishment record](https://www.coursera.org/account/accomplishments/specialization/VR533FXDM5KU)
-- **Microsoft Power BI Data Analyst Professional Certificate** · Microsoft · [Accomplishment record](https://www.coursera.org/account/accomplishments/specialization/IGT6WXAV9ZBM)
+- **Google Data Analytics Professional Certificate** · Google · [View record](https://www.coursera.org/account/accomplishments/specialization/1PZAULSE7FGL)
+- **Meta Data Analyst Professional Certificate** · Meta · [View record](https://www.coursera.org/account/accomplishments/specialization/VR533FXDM5KU)
+- **Microsoft Power BI Data Analyst Professional Certificate** · Microsoft · [View record](https://www.coursera.org/account/accomplishments/specialization/IGT6WXAV9ZBM)
 
 **AI and generative AI**
 
 - **AI Foundations** · OpenAI · [Course page](https://academy.openai.com/public/courses/ai-foundations-dnq5w)
-- **Google AI Professional Certificate** · Google · [Accomplishment record](https://www.coursera.org/account/accomplishments/specialization/EBGI2EF5PPQI)
-- **Generative AI Leader Professional Certificate** · Google Cloud · [Accomplishment record](https://www.coursera.org/account/accomplishments/specialization/OQLFOFT4S6U5)
-- **Microsoft AI Business Professional AB-730 Professional Certificate** · Microsoft · [Accomplishment record](https://www.coursera.org/account/accomplishments/specialization/4AQD1VI4YVT0)
-- **Claude Code in Action** · Anthropic · [View certificate](https://www.coursera.org/account/accomplishments/verify/NUT51ZU5N3L2)
-- **Gemini for Developers** · Google DeepMind · [View certificate](https://www.coursera.org/account/accomplishments/specialization/00T6XZZGKFIR)
+- **Google AI Professional Certificate** · Google · [View record](https://www.coursera.org/account/accomplishments/specialization/EBGI2EF5PPQI)
+- **Generative AI Leader Professional Certificate** · Google Cloud · [View record](https://www.coursera.org/account/accomplishments/specialization/OQLFOFT4S6U5)
+- **Microsoft AI Business Professional AB-730 Professional Certificate** · Microsoft · [View record](https://www.coursera.org/account/accomplishments/specialization/4AQD1VI4YVT0)
+- **Claude Code in Action** · Anthropic · [Certificate](https://www.coursera.org/account/accomplishments/verify/NUT51ZU5N3L2)
+- **Gemini for Developers** · Google DeepMind · [Certificate](https://www.coursera.org/account/accomplishments/specialization/00T6XZZGKFIR)
 
 **AI infrastructure and security**
 
-- **AI Infrastructure and Operations Fundamentals** · NVIDIA · [Accomplishment record](https://www.coursera.org/account/accomplishments/verify/3Q0TQX9FNUXH)
-- **Cyber Security: Security of AI** · Macquarie University · [Accomplishment record](https://www.coursera.org/account/accomplishments/verify/ZAQ15Z3YBRZU)
+- **AI Infrastructure and Operations Fundamentals** · NVIDIA · [View record](https://www.coursera.org/account/accomplishments/verify/3Q0TQX9FNUXH)
+- **Cyber Security: Security of AI** · Macquarie University · [View record](https://www.coursera.org/account/accomplishments/verify/ZAQ15Z3YBRZU)
 
 **Design and creative AI**
 
-- **Adobe Graphic Designer: Design that Demands Attention Professional Certificate** · Adobe · [Accomplishment record](https://www.coursera.org/account/accomplishments/specialization/IKO27HPFCA0U)
-- **Create and Enhance Visuals With AI Specialization** · Adobe · [Accomplishment record](https://www.coursera.org/account/accomplishments/specialization/LSCBE8QRF5YW)
-
-**Continuing study.** I’m working deeper into full-stack architecture and production reliability, and into the foundations, adaptation, serving, and evaluation of AI models. Rust is a separate systems-programming study, focused on ownership, lifetimes, and concurrency. [View the study roadmap](https://yaqyn.dev/cv/#cv-study).
+- **Adobe Graphic Designer: Design that Demands Attention Professional Certificate** · Adobe · [View record](https://www.coursera.org/account/accomplishments/specialization/IKO27HPFCA0U)
+- **Create and Enhance Visuals With AI Specialization** · Adobe · [View record](https://www.coursera.org/account/accomplishments/specialization/LSCBE8QRF5YW)
 
 <p align="center">
   <a href="https://www.boot.dev/u/yaqyn"><img src="assets/profile/coursework-white/bootdev.svg" width="104" height="38" alt="Boot.dev"></a>
@@ -254,13 +260,16 @@ I used coursework from several providers to go deeper where the projects raised 
   <a href="https://www.coursera.org/account/accomplishments/specialization/00T6XZZGKFIR"><img src="assets/profile/coursework-white/google-deepmind.svg" width="104" height="38" alt="Google DeepMind"></a>
 </p>
 
+</details>
+
+**Continuing study.** I’m working deeper into full-stack architecture and production reliability, and into the foundations, adaptation, serving, and evaluation of AI models. Rust is a separate systems-programming study, focused on ownership, lifetimes, and concurrency. [View the study roadmap](https://yaqyn.dev/cv/#cv-study).
+
 <p align="center"><em>Knowledge becomes more useful when others can build upon it.</em></p>
 
-<h4>Projects built along the way</h4>
+<details>
+<summary><strong>Projects built along the way</strong></summary>
 
-TextScope made me decide what counted as a word; Orbit and the games gave me rules that had to hold up while someone played. Folio, Portlight, Waymark, and Threadline took those questions into sites and services. Readlane and SiteLens had to handle information arriving from elsewhere; CineSearch and Workbench carried the work into retrieval and coding agents. The cards are grouped by what I was practicing, not by date or certificate.
-
-Open any card to see the code. The [professional background](https://yaqyn.dev/cv/) keeps the fuller record of study; the [articles](https://yaqyn.dev/writing/) and [Academy](https://yaqyn.dev/academy/) are where you can work through the ideas yourself.
+This collection documents practical work in application development, web services, data processing, and information retrieval. The projects are grouped by technical focus, with source code available for each.
 
 <table role="presentation">
   <tbody>
@@ -287,9 +296,13 @@ Open any card to see the code. The [professional background](https://yaqyn.dev/c
 
 </details>
 
+</section>
+
 ---
 
-<h2 id="academy"><a href="https://yaqyn.dev/academy/"><img src="assets/profile/learnings/academy.svg" width="72" height="48" alt="">&nbsp; Academy</a></h2>
+## Academy
+
+![Stippled silver-gray open book on a near-black background](assets/profile/academy-cover.webp)
 
 ### What the finished work leaves out
 
@@ -320,7 +333,7 @@ Start with a foundation or pick up a question you’ve already met in your own w
 
 </details>
 
----
+<p align="center"><img src="assets/profile/thank-you-separator.svg" width="440" height="36" alt=""></p>
 
 ## Thank you
 
