@@ -35,7 +35,7 @@ I designed and built HyperQuote at ModernGroup. It grew out of the company’s o
 <details>
 <summary><strong>More about HyperQuote</strong></summary>
 
-<h4><a href="https://yaqyn.dev/work/projects/hyperquote/">From material request to site delivery</a></h4>
+<h4>HyperQuote: From material request to site delivery</h4>
 
 A quote revision, a stock reservation, and a delivery confirmation belong to the same order, but they don’t give everyone permission to edit it. The case study follows what each role can see and change as responsibility passes from one workspace to the next.
 
@@ -74,7 +74,7 @@ qvOS is the open-source Arch Linux environment I engineer and use for daily deve
 <details>
 <summary><strong>More about qvOS</strong></summary>
 
-<h4><a href="https://yaqyn.dev/work/projects/qvos/">A Linux workbench for development and research</a></h4>
+<h4>qvOS: A Linux workbench for development and research</h4>
 
 The installer and system CLI handle setup and maintenance outside the desktop interface. The case study also explores what it would take to make development workspaces repeatable and local model evaluations reviewable. Those studies are distinct from the tools already in the source tree.
 
