@@ -2,11 +2,11 @@
 
 # Abdulrahman M. Yaqyn
 
-**Software Engineer & Applied AI Researcher**
+**Software & Systems Architect | Digital Transformation & Applied AI**
 
-I build internal business systems and customer portals, including the backend services and infrastructure they run on. My background in business sciences and accounting shapes the work: an order needs clear rules for who can move it forward, and a report needs figures that can be traced to the records behind them.
+Since 2025, I’ve served as Head of Engineering & Digital Transformation at ModernGroup, a construction and contracting business that also works in architectural design and building materials procurement. I take hands-on responsibility from requirements through implementation. That includes HyperQuote’s procurement platform and ModernGroup’s bilingual corporate site, which connects seven service disciplines and a filterable project portfolio to structured inquiries.
 
-My design work spans brand strategy, visual and verbal identity, and the interfaces where people put a system to use. In applied AI research, I reproduce methods from papers, evaluate models, and build retrieval systems or assistants where the task is clear and someone can check the output. I publish case studies, open-source work, and lessons so others can see how those decisions were made and try the methods themselves.
+Accounting shapes how I model transactions and approvals. Brand strategy and interface design shape how people use the result. I share the work others can learn from through open-source projects, technical articles, and Academy courses.
 
 [Contact](https://yaqyn.dev/contact/) · [yaqyn.dev](https://yaqyn.dev/)
 
@@ -28,7 +28,7 @@ My design work spans brand strategy, visual and verbal identity, and the interfa
 
 <h3><a href="https://yaqyn.dev/work/projects/hyperquote/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hyperquote-logo.png"><img src="assets/profile/hyperquote-logo-light.png" width="400" alt="HyperQuote"></picture></a></h3>
 
-I designed and built HyperQuote for building-materials procurement in Egypt. A request starts with a specification and a quantity; by the time the materials reach a site, someone has priced them, checked stock, approved payment, and arranged delivery. HyperQuote connects those handoffs through a customer portal, staff workspaces, and a driver app. The public walkthrough uses fictional data; the application source is private.
+I designed and built HyperQuote at ModernGroup. It grew out of the company’s own sourcing needs and was designed to serve other construction companies and customers. Four applications cover that work: a commercial website, a customer portal, an internal operations platform, and a driver app. The public walkthrough uses fictional records.
 
 [Case study](https://yaqyn.dev/work/projects/hyperquote/) · [Public showcase](https://github.com/yaqyn/HyperQuote)
 
@@ -37,7 +37,7 @@ I designed and built HyperQuote for building-materials procurement in Egypt. A r
 
 <h4><a href="https://yaqyn.dev/work/projects/hyperquote/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hyperquote-logo.png"><img src="assets/profile/hyperquote-logo-light.png" width="224" alt="HyperQuote"></picture></a></h4>
 
-Sales needs enough detail to price the request. Finance needs to know what it is approving, and dispatch needs to know the order is ready. The case study follows what each role can see and change as the same order moves between them.
+A quote revision, a stock reservation, and a delivery confirmation belong to the same order, but they don’t give everyone permission to edit it. The case study follows what each role can see and change as responsibility passes from one workspace to the next.
 
 <a href="https://yaqyn.dev/work/projects/hyperquote/"><img src="assets/profile/hyperquote.webp" width="760" alt="Illustration of cranes and material deliveries at a construction site"></a>
 
@@ -50,16 +50,16 @@ Sales needs enough detail to price the request. Finance needs to know what it is
 <h5><a href="https://yaqyn.dev/work/projects/hyperquote/#access"><img src="assets/profile/icons/hyperquote-features.svg" width="21" height="21" alt=""> Features</a></h5>
 
 - **From a specification to a quote.** Search by specification, enter quantities, and review the project list before asking sales to price it. A previous order can become an editable draft without changing the original.
-- **Lyon, the planning assistant.** The signed-in portal uses Lyon to help find materials and prepare an editable list. Customers can review and revise the list before sending a quote request.
+- **Lyon, the planning assistant.** Lyon calls catalog search tools and returns a validated, editable material list. The signed-in portal supplies account context; the customer reviews the draft and decides whether to submit it.
 - **Approval before preparation.** Sales manages quote revisions, inventory handles reservations, and finance approves payment before warehouse and dispatch take over.
 - **Delivery verification.** Drivers see assigned work and record the site handoff against the order the customer follows in the portal.
 - **Bilingual use.** The customer and driver experiences support English and Arabic. The showcase also documents light and dark themes, installable apps, and integrated help.
 
 <h5><a href="https://yaqyn.dev/work/projects/hyperquote/#platform"><img src="assets/profile/icons/hyperquote-stack.svg" width="21" height="21" alt=""> Stack</a></h5>
 
-- **Customer surfaces:** public catalogue and signed-in portal with a shared customer account and editable material lists.
-- **Operations:** role-specific staff workspaces, order history, and a dedicated, network-connected driver app.
-- **Connected services:** Lyon uses the context available to the current user; AI, phone, and email depend on their connected services. The public docs describe the components without disclosing a framework-level stack.
+- **Applications:** A TypeScript monorepo shares packages across the four applications. TanStack Start server functions validate requests before calling database workflows.
+- **Data and access:** PostgreSQL on Supabase stores procurement records. Session authentication, role checks, and row-level policies scope access to a customer account, a staff role, or a driver assignment.
+- **Delivery:** Cloudflare Workers deployment is configured, and GitHub Actions runs type checks and automated tests. Application source and deployment configuration remain private.
 
 </details>
 
@@ -67,7 +67,7 @@ Sales needs enough detail to price the request. Finance needs to know what it is
 
 <h3><a href="https://yaqyn.dev/work/projects/qvos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/qvos-logo.png"><img src="assets/profile/qvos-logo-light.png" width="218" alt="qvOS"></picture></a></h3>
 
-qvOS is the open-source Arch Linux workbench I build and use for development and research. Hyprland keeps the terminal, editor, and browser within reach of the keyboard. The workbench is in active development; the case study distinguishes the daily setup from proposals for provisioning, recovery, and local model evaluation.
+qvOS is the open-source Arch Linux environment I engineer and use for daily development and research. I built it to keep the same keyboard-driven Hyprland workflow through setup, updates, and recovery. The distribution is in active development.
 
 [Source and documentation](https://github.com/yaqyn/qvOS) · [Case study](https://yaqyn.dev/work/projects/qvos/)
 
@@ -76,7 +76,7 @@ qvOS is the open-source Arch Linux workbench I build and use for development and
 
 <h4><a href="https://yaqyn.dev/work/projects/qvos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/qvos-logo.png"><img src="assets/profile/qvos-logo-light.png" width="136" alt="qvOS"></picture></a></h4>
 
-Returning to a task should not mean rebuilding its workspace. The daily setup keeps related tools together. The studies ask what else the workspace could preserve: the versions a project depends on, the evidence needed before a rollback, and the sources used to check a model’s answer.
+The installer and system CLI handle setup and maintenance outside the desktop interface. The case study also explores what it would take to make development workspaces repeatable and local model evaluations reviewable. Those studies are distinct from the tools already in the source tree.
 
 <a href="https://yaqyn.dev/work/projects/qvos/"><img src="assets/profile/qvos.webp" width="760" alt="A dithered monolith with birds overhead"></a>
 
@@ -87,15 +87,15 @@ Returning to a task should not mean rebuilding its workspace. The daily setup ke
 <h5><a href="https://yaqyn.dev/work/projects/qvos/#desktop"><img src="assets/profile/icons/qvos-features.svg" width="21" height="21" alt=""> Features</a></h5>
 
 - **Keyboard-driven workspaces.** Hyprland tiles the terminal beside the editor or browser and lets me switch between tasks by keyboard.
-- **Installation and system controls.** The native installer handles setup. The scriptable CLI gives recurring system operations a place outside the desktop interface.
+- **Installation and system controls.** A Go terminal installer and Bash system CLI handle setup and maintenance. The ISO build pins the source commit, and package updates are signed.
 - **Workspace setup study.** Review runtime versions, dependency lockfiles, and a local database service before opening the proposed workspace.
-- **Check before restoring.** The recovery study checks for the missing configuration file and identifies later changes a rollback would discard. No restore was applied in the study.
+- **Check before restoring.** qvOS integrates encrypted Btrfs installation, Snapper snapshots, and Limine boot recovery. The separate recovery study shows how to check what a rollback would discard; it does not report a completed restore.
 - **Source-linked research study.** Keep a source beside the assistant’s explanation so the claim can be checked without leaving the workspace.
 - **Local model evaluation study.** Check citations against model outputs before comparing speed. The study shows the review process, not benchmark results.
 
 <h5><a href="https://yaqyn.dev/work/projects/qvos/#stack"><img src="assets/profile/icons/qvos-stack.svg" width="21" height="21" alt=""> Stack</a></h5>
 
-- **Workbench:** Arch Linux, Hyprland, Ghostty, Cursor, Neovim, and Lazygit.
+- **Workbench:** Arch Linux and Hyprland, with selected Omarchy foundations. Go and Bash power the installer and CLI; Btrfs, Snapper, and Limine support recovery.
 - **Setup study:** Mise, Bun, uv, Docker Compose, and a local PostgreSQL service.
 - **Evaluation study:** Herdr for parallel terminal sessions and Ollama for proposed local model runs.
 
@@ -122,7 +122,7 @@ A system has to make sense to the person approving a change, the person reading 
 - **Delivery and operations.** Treat deployment as part of the application. CI/CD and repeatable infrastructure make a release traceable; logs, metrics, and traces help explain what happened. Backups, restore checks, and a rollback plan give operators choices when a release goes wrong.
 - **Business intelligence.** Start with the decision the report must support. Define the metric, check the records, and make the calculation traceable. SQL and an analytical model do different jobs from the dashboard that explains the result to a reader.
 - **Brand and digital experience.** Start with what a business needs to communicate and who needs to understand it. Positioning, naming, and voice guide the visual identity. In the interface, hierarchy, feedback, keyboard access, and responsive behavior determine whether people can actually use what was designed.
-- **Applied AI.** Separate reproducing a method or evaluating a model from putting it in an application. The research practice includes benchmarking and adaptation with LoRA and QLoRA. In document, voice, and other multimodal workflows, retrieval, reranking, tool access, and structured outputs need checks suited to the task. Forecasting and AI-assisted analytics have their own evaluation needs. Access, privacy, and human review are part of that design.
+- **Applied AI.** Define what the model can read, which tools it can call, and where a person must review the result. Lyon applies that approach to procurement drafts. CineSearch, a guided-project extension, combines keyword and semantic retrieval with reranking and includes a small precision and recall harness.
 
 
 ### Tools by practice
@@ -131,7 +131,7 @@ A service, a report, and a design handover don’t need the same stack.
 
 ### Software and data
 
-Python and Go for backend services and automation; JavaScript and TypeScript for interfaces; Git and GitHub for revision history and review. PostgreSQL, Supabase, and Convex support data and access patterns as needed. For reporting, SQL, Pandas, and Polars prepare records before Power BI presents the measures.
+Python and Go support backend work and automation; JavaScript and TypeScript cover interfaces and server code. Git and GitHub keep changes reviewable. PostgreSQL and Supabase support application data and access, while SQL, Pandas, and Polars prepare records for reporting in Power BI.
 
 <p>
   <a href="https://www.python.org/"><img src="assets/profile/stack/python.svg" width="36" height="36" alt="Python"></a>
@@ -149,7 +149,7 @@ Python and Go for backend services and automation; JavaScript and TypeScript for
 
 ### Applied AI and the workbench
 
-qvOS is the environment I work in. Hugging Face is a source for datasets and evaluation material, Ollama runs models locally, and Open WebUI keeps prompts and responses together for comparison. Releases from Nous Research are reference material for reproducing methods, not a substitute for testing them against the task.
+qvOS is the daily workbench. Hugging Face and Nous Research are references for models and datasets. Ollama runs models locally, and Open WebUI gives me an interface to try prompts and compare responses.
 
 <p>
   <a href="https://github.com/yaqyn/qvOS"><img src="assets/profile/stack/qvos-white.svg" width="36" height="36" alt="qvOS"></a>
@@ -192,7 +192,7 @@ Docker for consistent environments, Kubernetes where the workload calls for orch
 
 </details>
 
-I studied several subjects in parallel. Accounting gave me questions to take into data analysis, and learning how to run a service changed how I built backend projects. The certificates and selected coursework below are grouped by subject rather than date.
+I studied business sciences with a specialization in accounting at Akhbar Al Yom Academy (2021–2025), earning an Excellent final-year grade. Accounting gave me a reason to trace a report back to its records; backend and DevOps coursework taught me to follow a service past the point where it runs on my machine. The records below are grouped by subject rather than date.
 
 <details>
 <summary><strong>Certificates</strong></summary>
@@ -235,8 +235,8 @@ I used coursework from several providers to go deeper where the projects raised 
 
 **AI infrastructure and security**
 
-- **AI Infrastructure and Operations Fundamentals** · NVIDIA · [View record](https://www.coursera.org/account/accomplishments/verify/3Q0TQX9FNUXH)
-- **Cyber Security: Security of AI** · Macquarie University · [View record](https://www.coursera.org/account/accomplishments/verify/ZAQ15Z3YBRZU)
+- **AI Infrastructure and Operations Fundamentals** · NVIDIA · [Certificate](https://www.coursera.org/account/accomplishments/verify/3Q0TQX9FNUXH)
+- **Cyber Security: Security of AI** · Macquarie University · [Certificate](https://www.coursera.org/account/accomplishments/verify/ZAQ15Z3YBRZU)
 
 **Design and creative AI**
 
@@ -269,7 +269,7 @@ I used coursework from several providers to go deeper where the projects raised 
 <details>
 <summary><strong>Projects built along the way</strong></summary>
 
-This collection documents practical work in application development, web services, data processing, and information retrieval. The projects are grouped by technical focus, with source code available for each.
+This collection follows practical work in application development, web services, data processing, and retrieval. It includes guided builds and extensions. Each card links to the source and its project notes.
 
 <table role="presentation">
   <tbody>
