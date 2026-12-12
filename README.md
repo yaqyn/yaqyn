@@ -26,7 +26,7 @@ Accounting shapes how I model transactions and approvals. Brand strategy and int
 
 ![Stippled silver-gray architectural model on a near-black background](assets/profile/selected-projects-cover.webp)
 
-<h3><a href="https://yaqyn.dev/work/projects/hyperquote/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hyperquote-logo.png"><img src="assets/profile/hyperquote-logo-light.png" width="400" alt="HyperQuote"></picture></a></h3>
+<h3><a href="https://yaqyn.dev/work/projects/hyperquote/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hyperquote-wordmark-dark.svg"><img src="assets/profile/hyperquote-wordmark-light.svg" width="400" alt="HyperQuote"></picture></a></h3>
 
 I designed and built HyperQuote at ModernGroup. It grew out of the company’s own sourcing needs and was designed to serve other construction companies and customers. Four applications cover that work: a commercial website, a customer portal, an internal operations platform, and a driver app. The public walkthrough uses fictional records.
 
